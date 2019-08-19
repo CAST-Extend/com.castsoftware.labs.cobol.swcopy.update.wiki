@@ -27,6 +27,8 @@ The extension is published under GNU LGPL v3 open source license
 <a name="introduction"></a>
 # Introduction 
 This is an extension for replacing SWCOPY command in Cobol source files with COPY command.
+Original file is backed up in the deploy folder.
+This extension runs before analysis.
 
 <a name="situation"></a>
 # In what situation should you install this extension?
