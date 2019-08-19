@@ -36,7 +36,7 @@ If your application consists of Cobol Programs.
 
 Use Cases of Extension:
 - 
-Better onboarding of the application.
+Better onboarding of the application and also contributes to better linking of the code components.
 
 <a name="aipcompatibility"></a>
 # CAST AIP versions compatibility
