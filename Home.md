@@ -133,4 +133,7 @@ None
 ## Version 1.0.0 Release Notes
 * Initial version created by Cast labs Community.
 
+## Version 1.0.1 Release Notes
+* Included ++INCLUDE command
+
 
