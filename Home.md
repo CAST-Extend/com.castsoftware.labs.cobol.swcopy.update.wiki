@@ -136,4 +136,5 @@ None
 ## Version 1.0.1 Release Notes
 * Included ++INCLUDE command
 
-
+## Version 1.0.2 Release Notes
+Fixed a minor bug
