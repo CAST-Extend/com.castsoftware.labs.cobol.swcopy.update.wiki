@@ -138,3 +138,6 @@ None
 
 ## Version 1.0.2 Release Notes
 Fixed a minor bug
+
+## Version 1.0.3 Release Notes
+Updated for characters ' and ".
