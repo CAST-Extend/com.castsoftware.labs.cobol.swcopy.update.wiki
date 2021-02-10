@@ -144,3 +144,6 @@ Updated for characters ' and ".
 
 ## Version 1.0.4 Release Notes
 Fixed a minor bug
+
+## Version 1.0.5 Release Notes
+Replace EXEC RDMS with EXEC SQL
