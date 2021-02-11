@@ -147,3 +147,6 @@ Fixed a minor bug
 
 ## Version 1.0.5 Release Notes
 Replace EXEC RDMS with EXEC SQL
+
+## Version 1.0.6 Release Notes
+Support INC command with COPY command
