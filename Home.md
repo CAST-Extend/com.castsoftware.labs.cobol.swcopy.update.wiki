@@ -152,3 +152,6 @@ Replace EXEC RDMS with EXEC SQL
 
 ## Version 1.0.6 Release Notes
 Support INC command with COPY command
+
+## Version 1.0.7 Release Notes
+Support =COPY command with COPY command
