@@ -110,6 +110,14 @@ Start application run:
 ![STARTAPP](https://github.com/CAST-Extend/com.castsoftware.labs.cobol.swcopy.update/blob/master/SWCOPY_Stats.png)
 ![SOURCE_UPDATE](https://github.com/CAST-Extend/com.castsoftware.labs.cobol.swcopy.update/blob/master/SWCOPY_update_Compare.JPG)
 
+|Original command   | Replaced by |  
+| ------------- | ----------------- |  
+| SWCOPY| COPY       |  
+| INCLUDE | COPY       |  
+| ++INCLUDE| COPY       |  
+| INC| COPY       |  
+| =COPY| COPY       |  
+| EXEC RDMS| EXEC SQL       |  
 
 <a name="graphical"></a>
 ## Sample graphical view in Enlighten
