@@ -165,5 +165,5 @@ Support INC command with COPY command
 ## Version 1.0.7 Release Notes
 Support =COPY command with COPY command
 
-## Version 1.0.8Release Notes
+## Version 1.0.8 Release Notes
 Support COPY IDMS command with COPY command
