@@ -118,6 +118,7 @@ Start application run:
 | INC| COPY       |  
 | =COPY| COPY       |  
 | EXEC RDMS| EXEC SQL       |  
+| COPY IDMS| COPY       |  
 
 <a name="graphical"></a>
 ## Sample graphical view in Enlighten
@@ -163,3 +164,6 @@ Support INC command with COPY command
 
 ## Version 1.0.7 Release Notes
 Support =COPY command with COPY command
+
+## Version 1.0.8Release Notes
+Support COPY IDMS command with COPY command
