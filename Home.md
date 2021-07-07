@@ -118,6 +118,7 @@ Start application run:
 | INC| COPY       |  
 | =COPY| COPY       |  
 | EXEC RDMS| EXEC SQL       |  
+| COPY IDMS RECORD| COPY       |  
 | COPY IDMS| COPY       |  
 
 <a name="graphical"></a>
@@ -167,3 +168,6 @@ Support =COPY command with COPY command
 
 ## Version 1.0.8 Release Notes
 Support COPY IDMS command with COPY command
+
+## Version 1.0.9 Release Notes
+Support COPY IDMS RECORD command with COPY command
