@@ -171,3 +171,7 @@ Support COPY IDMS command with COPY command
 
 ## Version 1.0.9 Release Notes
 Support COPY IDMS RECORD command with COPY command
+
+
+## Version 1.0.10 Release Notes
+replaced .tmp files with .zipfile
