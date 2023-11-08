@@ -177,3 +177,6 @@ replaced .tmp files with .zipfile
 
 ## Version 1.0.11 Release Notes
 Create zipfile of source folder if Analysis unit is cobol or pli.
+
+## Version 1.0.12 Release Notes
+removed zipfile creation step
