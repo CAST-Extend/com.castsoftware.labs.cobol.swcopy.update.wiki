@@ -180,3 +180,6 @@ Create zipfile of source folder if Analysis unit is cobol or pli.
 
 ## Version 1.0.12 Release Notes
 removed zipfile creation step
+
+## Version 1.0.13 Release Notes
+Added Linux compatibility.
